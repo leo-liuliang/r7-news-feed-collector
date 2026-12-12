@@ -1,0 +1,30 @@
+{
+  "project": "r7",
+  "started_at": "2026-12-12T09:48:56+00:00",
+  "finished_at": "2026-12-12T09:49:06+00:00",
+  "status": "partial",
+  "scope": "full",
+  "requested_sample_limit": 0,
+  "source_exhausted": true,
+  "discovered": 100,
+  "records": 100,
+  "accepted": 99,
+  "failures": 0,
+  "missing_required": {
+    "title": 0,
+    "url": 0,
+    "published_raw": 0,
+    "published_utc": 0,
+    "text": 1
+  },
+  "notes": [],
+  "portfolio_rows": 98,
+  "portfolio_columns": [
+    "title",
+    "published_utc",
+    "url",
+    "feed_url",
+    "content_scope",
+    "fetched_at"
+  ]
+}

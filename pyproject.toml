@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r7-standalone-collector"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.32,<3", "beautifulsoup4>=4.12,<5", "openpyxl>=3.1,<4", "defusedxml>=0.7,<1"]
+
+[project.scripts]
+r7-collect = "r7_collector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["r7_collector*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["output", "samples", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]
+
+[tool.setuptools.package-data]
+r7_collector = ["default_config.json"]
